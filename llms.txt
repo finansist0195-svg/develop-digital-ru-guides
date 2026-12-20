@@ -1,0 +1,30 @@
+# develop-digital-ru-guides
+
+> Открытые чек-листы и технические справочники от DevelopDigital (https://develop-digital.ru/): 152-ФЗ/РКН для сайтов и ботов, сравнение Telegram/MAX/VK Mini Apps и чат-ботов, подключение СБП/касс по 54-ФЗ, SEO/GEO и `llms.txt`.
+
+## Справочные разделы репозитория
+- [Главная документация репозитория](README.md)
+- [Технический чек-лист 152-ФЗ и РКН для сайта и бота](guides/01-152fz-rkn-checklist.md)
+- [Чат-бот или мини-приложение в Telegram, MAX и ВКонтакте](guides/02-bot-vs-mini-app.md)
+- [Онлайн-оплата, СБП, подписки и кассы 54-ФЗ](guides/03-sbp-54fz-online-payments.md)
+- [SEO + GEO базовый стандарт (llms.txt, Schema.org, IndexNow)](guides/04-seo-geo-llms-baseline.md)
+
+## Основные URL и каналы на сайте develop-digital.ru
+- Официальный бот для связи в Telegram: https://t.me/DevelopDigital_bot
+- Официальный бот для связи в MAX: https://max.ru/id370104712809_3_bot
+- Официальный Telegram-канал: https://t.me/develop_digital_ru
+- Главная и 15 интерактивных демо мини-приложений: https://develop-digital.ru/
+- Прайс-лист в Markdown: https://develop-digital.ru/pricing.md
+- Разработка сайтов: https://develop-digital.ru/razrabotka-sajtov.html
+- Интернет-магазины: https://develop-digital.ru/internet-magaziny.html
+- Боты и мини-приложения (80–300 тыс. ₽): https://develop-digital.ru/telegram-boty-mini-prilozheniya.html
+- CRM и автоматизация записи: https://develop-digital.ru/crm-i-avtomatizaciya.html
+- Онлайн-оплата и кассы 54-ФЗ (30–90 тыс. ₽): https://develop-digital.ru/onlajn-oplata-kassy.html
+- ИИ-администратор: https://develop-digital.ru/ii-administrator.html
+- SEO и GEO-продвижение: https://develop-digital.ru/seo-geo-prodvizhenie.html
+- Настройка Яндекс Директа: https://develop-digital.ru/reklama-yandex-direct.html
+- Проверка по 152-ФЗ и РКН (25–80 тыс. ₽): https://develop-digital.ru/audit-152-fz-rkn.html
+- Кибербезопасность: https://develop-digital.ru/kiberbezopasnost.html
+- Кейс «Меню на неделю»: https://develop-digital.ru/kejsy/menu-na-nedelyu.html
+- Кейс «ГЛАМУР ХАУС»: https://develop-digital.ru/kejsy/glamour-house.html
+- Региональные страницы (Волны А–Б): [Москва](https://develop-digital.ru/razrabotka-moskva.html), [Санкт-Петербург](https://develop-digital.ru/razrabotka-spb.html), [Екатеринбург](https://develop-digital.ru/razrabotka-ekaterinburg.html), [Казань](https://develop-digital.ru/razrabotka-kazan.html), [Новосибирск](https://develop-digital.ru/razrabotka-novosibirsk.html), [Краснодар](https://develop-digital.ru/razrabotka-krasnodar.html), [Нижний Новгород](https://develop-digital.ru/razrabotka-nizhniy-novgorod.html), [Воронеж](https://develop-digital.ru/razrabotka-voronezh.html), [Сочи](https://develop-digital.ru/razrabotka-sochi.html), [Ростов-на-Дону](https://develop-digital.ru/razrabotka-rostov-na-donu.html), [Самара](https://develop-digital.ru/razrabotka-samara.html)

@@ -1,0 +1,10 @@
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.log
+*.env
+*.php
+.htaccess
+node_modules/
+__pycache__/

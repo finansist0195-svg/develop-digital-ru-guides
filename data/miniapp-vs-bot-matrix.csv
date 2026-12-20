@@ -1,0 +1,10 @@
+criterion,chat_bot_buttons,mini_app_interface,hybrid_bot_plus_miniapp
+interface_type,Линейные кнопки и сообщения в ленте чата,Полноценный веб-экран с карточками и календарём внутри мессенджера,Уведомления и повтор в чате + наглядный выбор на экране
+service_count_sweet_spot,До 5-7 простых услуг без сложной вложенности,От 8 до 500+ услуг или каталог товаров с фильтрами,Любой объём каталога и расписания
+multi_branch_and_staff,Неудобно (много шагов Назад),Удобно (переключение филиала и мастера в 1 клик),Оптимально (фильтры на экране + быстрые пуши)
+repeat_visit_speed,Очень высокая (1-2 касания в напоминании),Высокая (карточка истории визитов),Максимальная (кнопка Повторить + календарь слотов)
+online_payment_54fz,Оплата по внешней ссылке из переписки,Встроенный чекаут СБП/картами и подписки,Встроенный чекаут + отправка чека/статуса в диалог
+platforms_supported,"Telegram, MAX, ВКонтакте","Telegram Mini Apps, MAX Mini Apps, VK Mini Apps",Единый бэкенд одновременно на 3 мессенджера
+budget_benchmark_rub,От 80 000 ₽,120 000 – 300 000 ₽,120 000 – 300 000 ₽
+timeline_weeks,1–2 недели,2–3 недели,2–3 недели
+reference_url,https://develop-digital.ru/bot-ili-mini-prilozhenie.html,https://develop-digital.ru/telegram-boty-mini-prilozheniya.html,https://develop-digital.ru/kejsy/menu-na-nedelyu.html
