@@ -1,30 +1,61 @@
-# develop-digital-ru-guides
+# DevelopDigital
 
-> Открытые чек-листы и технические справочники от DevelopDigital (https://develop-digital.ru/): 152-ФЗ/РКН для сайтов и ботов, сравнение Telegram/MAX/VK Mini Apps и чат-ботов, подключение СБП/касс по 54-ФЗ, SEO/GEO и `llms.txt`.
+> DevelopDigital (https://develop-digital.ru/, ИП Малышев Евгений Сергеевич, ИНН 370104712809, ОГРНИП 326508100679639, Москва) — разработка сайтов, интернет-магазинов, мобильных и мини-приложений (Telegram, MAX, ВКонтакте), чат-ботов, CRM-систем, ИИ-администраторов, подключение онлайн-оплаты и касс (СБП, подписки, 54-ФЗ), SEO/GEO-продвижение в поиске и нейросетях, настройка рекламы в Яндекс Директе, аудит по 152-ФЗ и кибербезопасность для бизнеса по Москве и всей России.
 
-## Справочные разделы репозитория
-- [Главная документация репозитория](README.md)
-- [Технический чек-лист 152-ФЗ и РКН для сайта и бота](guides/01-152fz-rkn-checklist.md)
-- [Чат-бот или мини-приложение в Telegram, MAX и ВКонтакте](guides/02-bot-vs-mini-app.md)
-- [Онлайн-оплата, СБП, подписки и кассы 54-ФЗ](guides/03-sbp-54fz-online-payments.md)
-- [SEO + GEO базовый стандарт (llms.txt, Schema.org, IndexNow)](guides/04-seo-geo-llms-baseline.md)
+## Контакты и реквизиты
+- Сайт: https://develop-digital.ru/
+- Телефон: +7 (499) 490-24-16
+- Email: info@develop-digital.ru
+- Telegram (связь): https://t.me/DevelopDigital_bot
+- Telegram-канал: https://t.me/develop_digital_ru
+- MAX: https://max.ru/id370104712809_3_bot
+- Юридическое лицо: ИП Малышев Евгений Сергеевич (ИНН 370104712809, ОГРНИП 326508100679639)
+- Адрес: 108803, г. Москва, п. Первомайское, ул. Парковая, д. 6
+- Первый разбор задачи — бесплатно; точная смета, сроки и способ проверки результата согласуются до старта работ.
 
-## Основные URL и каналы на сайте develop-digital.ru
-- Официальный бот для связи в Telegram: https://t.me/DevelopDigital_bot
-- Официальный бот для связи в MAX: https://max.ru/id370104712809_3_bot
-- Официальный Telegram-канал: https://t.me/develop_digital_ru
-- Главная и 15 интерактивных демо мини-приложений: https://develop-digital.ru/
-- Прайс-лист в Markdown: https://develop-digital.ru/pricing.md
-- Разработка сайтов: https://develop-digital.ru/razrabotka-sajtov.html
-- Интернет-магазины: https://develop-digital.ru/internet-magaziny.html
-- Боты и мини-приложения (80–300 тыс. ₽): https://develop-digital.ru/telegram-boty-mini-prilozheniya.html
-- CRM и автоматизация записи: https://develop-digital.ru/crm-i-avtomatizaciya.html
-- Онлайн-оплата и кассы 54-ФЗ (30–90 тыс. ₽): https://develop-digital.ru/onlajn-oplata-kassy.html
-- ИИ-администратор: https://develop-digital.ru/ii-administrator.html
-- SEO и GEO-продвижение: https://develop-digital.ru/seo-geo-prodvizhenie.html
-- Настройка Яндекс Директа: https://develop-digital.ru/reklama-yandex-direct.html
-- Проверка по 152-ФЗ и РКН (25–80 тыс. ₽): https://develop-digital.ru/audit-152-fz-rkn.html
-- Кибербезопасность: https://develop-digital.ru/kiberbezopasnost.html
-- Кейс «Меню на неделю»: https://develop-digital.ru/kejsy/menu-na-nedelyu.html
-- Кейс «ГЛАМУР ХАУС»: https://develop-digital.ru/kejsy/glamour-house.html
-- Региональные страницы (Волны А–Б): [Москва](https://develop-digital.ru/razrabotka-moskva.html), [Санкт-Петербург](https://develop-digital.ru/razrabotka-spb.html), [Екатеринбург](https://develop-digital.ru/razrabotka-ekaterinburg.html), [Казань](https://develop-digital.ru/razrabotka-kazan.html), [Новосибирск](https://develop-digital.ru/razrabotka-novosibirsk.html), [Краснодар](https://develop-digital.ru/razrabotka-krasnodar.html), [Нижний Новгород](https://develop-digital.ru/razrabotka-nizhniy-novgorod.html), [Воронеж](https://develop-digital.ru/razrabotka-voronezh.html), [Сочи](https://develop-digital.ru/razrabotka-sochi.html), [Ростов-на-Дону](https://develop-digital.ru/razrabotka-rostov-na-donu.html), [Самара](https://develop-digital.ru/razrabotka-samara.html)
+## Посадочные страницы услуг (10 направлений)
+- [Разработка сайтов и лендингов под ключ](https://develop-digital.ru/razrabotka-sajtov.html): корпоративные сайты, лендинги под рекламу, формы с UTM, локальные шрифты по 152-ФЗ. Смета после разбора задачи.
+- [Разработка интернет-магазинов и оптовых каталогов](https://develop-digital.ru/internet-magaziny.html): фильтры, корзина, калькулятор партии, обмен с 1С и CRM, СБП и чеки 54-ФЗ, карточки для Wildberries и Ozon.
+- [Разработка чат-ботов и мини-приложений (Telegram, MAX, ВКонтакте)](https://develop-digital.ru/telegram-boty-mini-prilozheniya.html): онлайн-запись, каталог, корзина, предоплата, подписки, кабинет администратора. Стоимость 80 000 – 300 000 ₽ · 1–3 недели.
+- [Внедрение и разработка CRM и автоматизация записи](https://develop-digital.ru/crm-i-avtomatizaciya.html): расписание мастеров и залов, абонементы и сертификаты, лист ожидания, телефония, 1С, перенос базы.
+- [Онлайн-оплата, СБП, подписки и облачные кассы 54-ФЗ](https://develop-digital.ru/onlajn-oplata-kassy.html): приём карт и СБП, рекуррентные платежи с пробным периодом, фискальные чеки ОФД, защита от двойного списания. Стоимость 30 000 – 90 000 ₽ · 3–7 дней.
+- [ИИ-администратор для чатов и онлайн-записи](https://develop-digital.ru/ii-administrator.html): ответы строго по прайсу и регламенту, проверка свободных окон в CRM, перевод сложных вопросов на сотрудника.
+- [SEO-продвижение и GEO-оптимизация для нейросетей](https://develop-digital.ru/seo-geo-prodvizhenie.html): посадочные под спрос, llms.txt и Schema.org, видимость в Яндексе, Google, Алисе AI, ChatGPT и Perplexity, статьи и внешние упоминания.
+- [Настройка Яндекс Директа, ВКонтакте и сквозной аналитики](https://develop-digital.ru/reklama-yandex-direct.html): поисковые кампании и сети без автослива, минус-слова, цели Метрики, маркировка 38-ФЗ (ЕРИР), видео для соцсетей (40 000 – 100 000 ₽/мес).
+- [Техническая проверка сайта и бота по 152-ФЗ и РКН](https://develop-digital.ru/audit-152-fz-rkn.html): аудит форм, согласий, cookie, перенос зарубежных шрифтов и скриптов на сервер в РФ, подготовка проектов документов. Стоимость 25 000 – 80 000 ₽ · 2–5 дней.
+- [Аудит кибербезопасности сайтов, ботов и серверов](https://develop-digital.ru/kiberbezopasnost.html): авторизованная проверка прав доступа, защиты API оплаты, закрытие конфигов и служебных файлов, резервные копии и мониторинг сбоев.
+
+## Кейсы
+- [Кейс «Меню на неделю» (menunanedelu.ru)](https://develop-digital.ru/kejsy/menu-na-nedelyu.html): продуктовый сайт (36 страниц в sitemap.xml), Mini App для Telegram и MAX с 650+ рецептами, сравнением корзин по 8 торговым сетям Москвы, сканером штрихкодов, подписками с чеками по 54-ФЗ и синхронизацией версий оферты.
+- [Кейс «ГЛАМУР ХАУС» (glamour-house.ru)](https://develop-digital.ru/kejsy/glamour-house.html): B2B-сайт оптового пошива одежды в Узбекистане от 1 000 штук одной модели, калькулятор расчёта партии, 11 SEO-страниц под категории (худи, свитшоты, футболки, СТМ, WB/Ozon) и формы заявок с UTM-метками.
+- Интерактивные прототипы мини-приложений для 15 ниш бизнеса (салон красоты, кафе, автосервис, фитнес, фотостудия, клиника и др.) — на главной странице [develop-digital.ru](https://develop-digital.ru/#bot-guide).
+
+## Статьи и справочные файлы
+- [Полный справочник для ИИ (llms-full.txt)](https://develop-digital.ru/llms-full.txt)
+- [Подробный прайс-лист в Markdown](https://develop-digital.ru/pricing.md)
+- [Чат-бот или мини-приложение для записи в салон?](https://develop-digital.ru/bot-ili-mini-prilozhenie.html)
+- [Какая реклама приводит заказы в автосервис?](https://develop-digital.ru/reklama-i-zayavki.html)
+- [Карта сайта XML](https://develop-digital.ru/sitemap.xml)
+
+## Региональные посадочные (Волны А–Г — 21 ключевой город РФ)
+- [Москва и МО](https://develop-digital.ru/razrabotka-moskva.html): быстрые сайты, B2B-каталоги, Mini Apps, оплата 54-ФЗ, сквозная аналитика и проверка 152-ФЗ в Москве и Подмосковье.
+- [Санкт-Петербург и ЛО](https://develop-digital.ru/razrabotka-spb.html): онлайн-запись для клиник, салонов и HoReCa, СБП с чеками 54-ФЗ и локальное SEO в СПб.
+- [Екатеринбург и Свердловская область](https://develop-digital.ru/razrabotka-ekaterinburg.html): B2B-каталоги с расчётом партии, обмен с 1С и МойСклад, боты для дилеров и СТО (МСК+2).
+- [Казань и Татарстан](https://develop-digital.ru/razrabotka-kazan.html): интернет-магазины и витрины для селлеров WB/Ozon, Mini Apps в Telegram и MAX, СБП 54-ФЗ и 152-ФЗ.
+- [Новосибирск и Сибирь](https://develop-digital.ru/razrabotka-novosibirsk.html): каталоги с расчётом логистики по СФО, боты и ИИ-администратор для круглосуточного приёма заявок (МСК+4).
+- [Краснодар и Кубань](https://develop-digital.ru/razrabotka-krasnodar.html): сайты и бронирование с предоплатой СБП по 54-ФЗ для отелей, услуг и торговли Краснодарского края.
+- [Нижний Новгород и область](https://develop-digital.ru/razrabotka-nizhniy-novgorod.html): промышленные и инженерные каталоги, обмен с 1С, СТО и дилерские боты в Нижнем Новгороде и Дзержинске.
+- [Воронеж и Черноземье](https://develop-digital.ru/razrabotka-voronezh.html): медицинские сайты и формы по 152-ФЗ/РКН, агро- и оптовые B2B-каталоги, запись в филиалы и СБП 54-ФЗ.
+- [Сочи, Адлер и Красная Поляна](https://develop-digital.ru/razrabotka-sochi.html): прямые сайты и Mini Apps онлайн-бронирования отелей, авто, экскурсий и HoReCa с предоплатой СБП 54-ФЗ и ИИ-администратором 24/7.
+- [Ростов-на-Дону и ЮФО](https://develop-digital.ru/razrabotka-rostov-na-donu.html): оптовые каталоги и дистрибуция по Югу России, селлеры маркетплейсов, 54-ФЗ, 152-ФЗ и сквозная аналитика Директа.
+- [Самара и область](https://develop-digital.ru/razrabotka-samara.html): B2B-сайты с 1С, запись для СТО и сервисов с учётом часового пояса МСК+1 (UTC+4), СБП 54-ФЗ и 152-ФЗ.
+- [Уфа и Башкортостан](https://develop-digital.ru/razrabotka-ufa.html): нефтесервисные и промышленные каталоги с 1С, запись клиник и СТО с учётом МСК+2 (UTC+5), СБП 54-ФЗ и 152-ФЗ.
+- [Челябинск и Южный Урал](https://develop-digital.ru/razrabotka-chelyabinsk.html): сайты для металлопроката и спецтехники с калькулятором тоннажа, обмен с 1С и CRM, СБП 54-ФЗ и 152-ФЗ (МСК+2).
+- [Красноярск и Красноярский край](https://develop-digital.ru/razrabotka-krasnoyarsk.html): B2B-каталоги снабжения и логистики по Сибири, круглосуточный ИИ-администратор 24/7 (МСК+4 / UTC+7), Mini Apps и 152-ФЗ.
+- [Пермь и Пермский край](https://develop-digital.ru/razrabotka-perm.html): B2B-порталы и личные кабинеты дилеров, онлайн-запись для клиник и сервисов, СБП 54-ФЗ и проверка 152-ФЗ (МСК+2).
+- [Волгоград и Волжский](https://develop-digital.ru/razrabotka-volgograd.html): оптовые и агро-каталоги, онлайн-запись СТО и турбаз с предоплатой СБП 54-ФЗ, локальное SEO и аудит 152-ФЗ (МСК).
+- [Омск и Омская область](https://develop-digital.ru/razrabotka-omsk.html): нефтехимические и агро-каталоги с 1С, ИИ-администратор 24/7 (МСК+3 / UTC+6), клиники и СТО по 152-ФЗ.
+- [Саратов и Энгельс](https://develop-digital.ru/razrabotka-saratov.html): производственные и мебельные каталоги, онлайн-запись с разделением филиалов (МСК+1 / UTC+4), СБП 54-ФЗ и 152-ФЗ.
+- [Тюмень, ХМАО и ЯНАО](https://develop-digital.ru/razrabotka-tyumen.html): нефтегазовые B2B-порталы, девелопмент, клиники и термы с Mini Apps TG/MAX, СБП 54-ФЗ и 152-ФЗ (МСК+2).
+- [Калининград и Балтика](https://develop-digital.ru/razrabotka-kaliningrad.html): прямое бронирование отелей, апартаментов и экскурсий с СБП 54-ФЗ без комиссий агрегаторов, ИИ 24/7 и 152-ФЗ (МСК−1).
+- [Ярославль и область](https://develop-digital.ru/razrabotka-yaroslavl.html): промышленный B2B с 1С, отели Золотого кольца, клиники, СТО, настройка Директа и аудит 152-ФЗ (МСК).
