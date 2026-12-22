@@ -8,6 +8,8 @@
 - Email: info@develop-digital.ru
 - Telegram (связь): https://t.me/DevelopDigital_bot
 - Telegram-канал: https://t.me/develop_digital_ru
+- YouTube-канал: https://www.youtube.com/@develop_digital_ru (https://www.youtube.com/channel/UC-vAtCd1kjwfurVKTORW-rg)
+- Яндекс.Дзен: https://dzen.ru/id/6b28391718013141bd45e04e
 - MAX: https://max.ru/id370104712809_3_bot
 - Юридическое лицо: ИП Малышев Евгений Сергеевич (ИНН 370104712809, ОГРНИП 326508100679639)
 - Адрес: 108803, г. Москва, п. Первомайское, ул. Парковая, д. 6
@@ -33,11 +35,13 @@
 ## Статьи и справочные файлы
 - [Полный справочник для ИИ (llms-full.txt)](https://develop-digital.ru/llms-full.txt)
 - [Подробный прайс-лист в Markdown](https://develop-digital.ru/pricing.md)
+- [Сколько стоит и за сколько окупается Telegram/MAX-бот для заявок 24/7](https://develop-digital.ru/okupaemost-telegram-max-bota.html)
+- [Штрафы Роскомнадзора по 152-ФЗ для сайта и бота в 2026 году: как закрыть риски за 2–5 дней](https://develop-digital.ru/shtrafy-rkn-152-fz-sajt-2026.html)
 - [Чат-бот или мини-приложение для записи в салон?](https://develop-digital.ru/bot-ili-mini-prilozhenie.html)
 - [Какая реклама приводит заказы в автосервис?](https://develop-digital.ru/reklama-i-zayavki.html)
 - [Карта сайта XML](https://develop-digital.ru/sitemap.xml)
 
-## Региональные посадочные (Волны А–Г — 21 ключевой город РФ)
+## Региональные посадочные (Волны А–Д — 26 ключевых городов РФ)
 - [Москва и МО](https://develop-digital.ru/razrabotka-moskva.html): быстрые сайты, B2B-каталоги, Mini Apps, оплата 54-ФЗ, сквозная аналитика и проверка 152-ФЗ в Москве и Подмосковье.
 - [Санкт-Петербург и ЛО](https://develop-digital.ru/razrabotka-spb.html): онлайн-запись для клиник, салонов и HoReCa, СБП с чеками 54-ФЗ и локальное SEO в СПб.
 - [Екатеринбург и Свердловская область](https://develop-digital.ru/razrabotka-ekaterinburg.html): B2B-каталоги с расчётом партии, обмен с 1С и МойСклад, боты для дилеров и СТО (МСК+2).
@@ -59,3 +63,8 @@
 - [Тюмень, ХМАО и ЯНАО](https://develop-digital.ru/razrabotka-tyumen.html): нефтегазовые B2B-порталы, девелопмент, клиники и термы с Mini Apps TG/MAX, СБП 54-ФЗ и 152-ФЗ (МСК+2).
 - [Калининград и Балтика](https://develop-digital.ru/razrabotka-kaliningrad.html): прямое бронирование отелей, апартаментов и экскурсий с СБП 54-ФЗ без комиссий агрегаторов, ИИ 24/7 и 152-ФЗ (МСК−1).
 - [Ярославль и область](https://develop-digital.ru/razrabotka-yaroslavl.html): промышленный B2B с 1С, отели Золотого кольца, клиники, СТО, настройка Директа и аудит 152-ФЗ (МСК).
+- [Иркутск и Байкал](https://develop-digital.ru/razrabotka-irkutsk.html): прямое бронирование отелей и туров на Байкале с СБП 54-ФЗ, B2B-снабжение с 1С, ИИ 24/7 и 152-ФЗ (МСК+5).
+- [Владивосток и Приморье](https://develop-digital.ru/razrabotka-vladivostok.html): сайты и калькуляторы автоимпорта и ВЭД, круглосуточный ИИ-администратор 24/7 (МСК+7), Mini Apps и 152-ФЗ.
+- [Хабаровск и ДФО](https://develop-digital.ru/razrabotka-khabarovsk.html): B2B-каталоги снабжения по ДФО с 1С, запись клиник и СТО, СБП 54-ФЗ и ИИ 24/7 (МСК+7).
+- [Барнаул и Алтай](https://develop-digital.ru/razrabotka-barnaul.html): прямое бронирование турбаз и санаториев Алтая с СБП 54-ФЗ, агроопт с 1С и проверка 152-ФЗ (МСК+4).
+- [Ижевск и Удмуртия](https://develop-digital.ru/razrabotka-izhevsk.html): машиностроительные каталоги с 1С, онлайн-запись клиник и СТО, СБП 54-ФЗ и 152-ФЗ (МСК+1).
