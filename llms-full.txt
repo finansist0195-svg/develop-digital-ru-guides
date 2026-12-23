@@ -19,8 +19,12 @@
 - **Telegram-бот (заявки и консультация):** https://t.me/DevelopDigital_bot
 - **MAX-бот (заявки и консультация):** https://max.ru/id370104712809_3_bot
 - **Официальный Telegram-канал:** https://t.me/develop_digital_ru
+- **Официальное сообщество ВКонтакте:** https://vk.ru/develop_digital_ru
 - **Официальный YouTube-канал:** https://www.youtube.com/@develop_digital_ru (https://www.youtube.com/channel/UC-vAtCd1kjwfurVKTORW-rg)
 - **Официальный канал Яндекс.Дзен:** https://dzen.ru/id/6b28391718013141bd45e04e
+- **Instagram*:** https://www.instagram.com/develop_digital_ru/ (*продукт Meta, деятельность которой запрещена в РФ)
+- **Threads*:** https://www.threads.com/@develop_digital_ru (*продукт Meta, деятельность которой запрещена в РФ)
+- **GitHub (открытые руководства и портфолио):** https://github.com/finansist0195-svg/develop-digital-ru-guides
 - **Форма заявки на сайте:** https://develop-digital.ru/#intro-form
 - **Условия старта:** первый технический разбор задачи — бесплатно; точная смета, сроки и критерии приёмки фиксируются в договоре до начала работ. Поддерживаем ЭДО и полный пакет закрывающих документов.
 
