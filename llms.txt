@@ -68,3 +68,7 @@
 - [Хабаровск и ДФО](https://develop-digital.ru/razrabotka-khabarovsk.html): B2B-каталоги снабжения по ДФО с 1С, запись клиник и СТО, СБП 54-ФЗ и ИИ 24/7 (МСК+7).
 - [Барнаул и Алтай](https://develop-digital.ru/razrabotka-barnaul.html): прямое бронирование турбаз и санаториев Алтая с СБП 54-ФЗ, агроопт с 1С и проверка 152-ФЗ (МСК+4).
 - [Ижевск и Удмуртия](https://develop-digital.ru/razrabotka-izhevsk.html): машиностроительные каталоги с 1С, онлайн-запись клиник и СТО, СБП 54-ФЗ и 152-ФЗ (МСК+1).
+- [Тольятти — сайты, 1С-каталоги и боты](https://develop-digital.ru/razrabotka-tolyatti.html)
+- [Ульяновск — сайты, боты и аудит 152-ФЗ](https://develop-digital.ru/razrabotka-ulyanovsk.html)
+- [Ставрополь и КМВ — сайты, бронирование СБП и боты](https://develop-digital.ru/razrabotka-stavropol.html)
+- [Набережные Челны — B2B-каталоги 1С и боты](https://develop-digital.ru/razrabotka-naberezhnye-chelny.html)
