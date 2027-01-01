@@ -42,10 +42,11 @@
 
 ---
 
-## Полная карта сайта `develop-digital.ru` — все 58 URL (`sitemap.xml`)
+## Полная карта сайта `develop-digital.ru` — все 59 URL (`sitemap.xml`)
 
 ### Экспертный блог (`/blog/`)
 - [Блог DevelopDigital](https://develop-digital.ru/blog/)
+- [Настройка Яндекс Директа в 2027 году без слива на автотаргетинг: оплата за заявки и сквозная аналитика](https://develop-digital.ru/blog/nastrojka-yandex-direct-oplata-za-zayavki-skvoznaya-analitika-2027.html)
 - [Разработка ботов и мини-приложений в мессенджере MAX в 2027 году: смета, сроки и единый бэкенд с Telegram](https://develop-digital.ru/blog/razrabotka-botov-i-mini-prilozhenij-v-messendzhere-max-2027.html)
 - [Чек-лист приёмки сайта, бота и Mini App в 2027 году: 12 проверок](https://develop-digital.ru/blog/chek-list-priemki-sajta-bota-mini-app-2027.html)
 - [7 способов запустить сайт, бота и Mini App в РФ в 2027 году](https://develop-digital.ru/blog/7-sposobov-zapustit-sajt-bota-mini-app-2027.html)
